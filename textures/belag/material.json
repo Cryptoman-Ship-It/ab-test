@@ -1,0 +1,146 @@
+{
+  "wiese": {
+    "label": "Wiese · Klee",
+    "span": 64,
+    "rough": 0.93,
+    "family": "Grün"
+  },
+  "wald": {
+    "label": "Waldboden · Nadeln",
+    "span": 48,
+    "rough": 0.98,
+    "family": "Grün"
+  },
+  "laub": {
+    "label": "Laub · Oktober",
+    "span": 48,
+    "rough": 0.92,
+    "family": "Grün"
+  },
+  "acker": {
+    "label": "Acker · Furchen",
+    "span": 64,
+    "rough": 0.97,
+    "family": "Grün"
+  },
+  "schnee": {
+    "label": "Schnee · verharscht",
+    "span": 64,
+    "rough": 0.82,
+    "family": "Grün"
+  },
+  "kies": {
+    "label": "Kiesweg · Kalk",
+    "span": 48,
+    "rough": 0.94,
+    "family": "Wege"
+  },
+  "asphalt": {
+    "label": "Asphalt · alt",
+    "span": 64,
+    "rough": 0.82,
+    "family": "Wege"
+  },
+  "pflaster": {
+    "label": "Granitriegel",
+    "span": 32,
+    "rough": 0.84,
+    "family": "Wege"
+  },
+  "beton": {
+    "label": "Betonplatten",
+    "span": 48,
+    "rough": 0.84,
+    "family": "Wege"
+  },
+  "dielen": {
+    "label": "Dielen · geölt",
+    "span": 48,
+    "rough": 0.62,
+    "family": "Innen"
+  },
+  "dielen_alt": {
+    "label": "Dielen · abgetreten",
+    "span": 48,
+    "rough": 0.86,
+    "family": "Innen"
+  },
+  "parkett": {
+    "label": "Stabparkett · Eiche",
+    "span": 48,
+    "rough": 0.55,
+    "family": "Innen"
+  },
+  "kachel": {
+    "label": "Ladenfliese",
+    "span": 42,
+    "rough": 0.51,
+    "family": "Innen"
+  },
+  "terrazzo": {
+    "label": "Terrazzo · Amt",
+    "span": 48,
+    "rough": 0.64,
+    "family": "Innen"
+  },
+  "linoleum": {
+    "label": "Linoleum · Salbei",
+    "span": 56,
+    "rough": 0.59,
+    "family": "Innen"
+  },
+  "ziegel": {
+    "label": "Backstein · Sockel",
+    "span": 30,
+    "rough": 0.93,
+    "family": "Wand"
+  },
+  "putz": {
+    "label": "Kalkputz · warm",
+    "span": 48,
+    "rough": 0.91,
+    "family": "Wand"
+  },
+  "wasser": {
+    "label": "See · Wellen",
+    "span": 64,
+    "rough": 0.28,
+    "family": "Ufer"
+  },
+  "ufer": {
+    "label": "Uferkies · nass",
+    "span": 40,
+    "rough": 0.61,
+    "family": "Ufer"
+  },
+  "hang": {
+    "label": "Hang · Moos und Stein",
+    "span": 52,
+    "rough": 0.92,
+    "family": "Grün"
+  },
+  "erde": {
+    "label": "Feldweg · Lehm",
+    "span": 48,
+    "rough": 0.94,
+    "family": "Wege"
+  },
+  "garage": {
+    "label": "Werkstatt · Beton",
+    "span": 48,
+    "rough": 0.78,
+    "family": "Innen"
+  },
+  "filz": {
+    "label": "Nadelfilz · Rostrot",
+    "span": 36,
+    "rough": 0.95,
+    "family": "Innen"
+  },
+  "holz": {
+    "label": "Holz · natur",
+    "span": 32,
+    "rough": 0.67,
+    "family": "Wand"
+  }
+}
